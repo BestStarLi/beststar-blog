@@ -142,6 +142,7 @@ article .markdown .alert {
   border-inline-start: var(--ifm-blockquote-border-left-width) solid var(--ifm-color-primary);
   margin: 0 0 var(--ifm-spacing-vertical);
   padding: var(--ifm-blockquote-padding-vertical) var(--ifm-blockquote-padding-horizontal);
+  text-align: justify;
 }
 
 .answer-block > :last-child {
